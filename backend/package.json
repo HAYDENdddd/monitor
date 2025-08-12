@@ -1,0 +1,32 @@
+{
+  "name": "erc20-tracker-backend",
+  "version": "1.0.0",
+  "description": "Backend service for ERC20 transfer tracking",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js",
+    "migrate": "node src/database/migrate.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.18.2",
+    "node-cron": "^3.0.3",
+    "sqlite3": "^5.1.6",
+    "viem": "^2.21.1",
+    "ws": "^8.18.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.3"
+  },
+  "keywords": [
+    "ethereum",
+    "erc20",
+    "viem",
+    "indexer"
+  ],
+  "author": "",
+  "license": "MIT"
+}

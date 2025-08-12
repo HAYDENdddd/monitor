@@ -1,0 +1,15 @@
+{
+  "name": "erc20-transfer-tracker",
+  "version": "1.0.0",
+  "description": "ERC20 transfer tracking application with React frontend and Node.js backend",
+  "scripts": {
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && npm run dev",
+    "install:all": "npm install && cd frontend && npm install && cd ../backend && npm install",
+    "build:frontend": "cd frontend && npm run build",
+    "start:backend": "cd backend && npm start"
+  },
+  "keywords": ["ethereum", "erc20", "viem", "react", "reown", "appkit"],
+  "author": "",
+  "license": "MIT"
+}
